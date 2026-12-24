@@ -1,14 +1,16 @@
 {
     "manifest_version": 3,
     "name": "Neurodivergent Learning Assistant",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "An AI-supported browser extension designed to assist neurodivergent university students with online learning content.",
     "permissions": [
         "activeTab",
         "storage"
     ],
     "host_permissions": [
-        "https://ict620-browser-extension.onrender.com/*"
+        "https://ict620-browser-extension.onrender.com/*",
+        "http://localhost:5000/*",
+        "http://127.0.0.1:5000/*"
     ],
     "action": {
         "default_popup": "workspace.html",
