@@ -2,8 +2,8 @@
 
 // Backend address. For local testing, change this to
 // "http://localhost:5000" and reload the extension.
-const API_BASE_URL = "http://localhost:5000";
-//const API_BASE_URL = "https://ict620-browser-extension.onrender.com";
+//const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://ict620-browser-extension.onrender.com";
 
 const NO_SELECTION_TEXT = "Select some text from the webpage.";
 
